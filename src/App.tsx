@@ -26,7 +26,7 @@ export default function App() {
         setSelectedProfile={setSelectedProfile}
       />
       
-      <main className="max-w-[1600px] mx-auto px-6 py-6 space-y-6">
+      <main className="max-w-[1600px] mx-auto px-6 py-6 space-y-6 mt-[140px]">
         {/* Status Geral - Visão rápida */}
         <StatusGeral />
         

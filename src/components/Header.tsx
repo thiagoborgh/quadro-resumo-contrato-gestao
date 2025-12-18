@@ -28,7 +28,7 @@ export function Header({
   const perfis = ['OS', 'UGE', 'Governança'];
 
   return (
-    <header className="bg-black border-b border-gray-800 sticky top-0 z-40 shadow-md">
+    <header className="bg-black border-b border-gray-800 fixed top-0 left-0 right-0 z-50 shadow-md">
       {/* Top bar com logo do Governo de SP */}
       <div className="bg-black border-b border-gray-800">
         <div className="px-6 py-3 flex items-center justify-between">
