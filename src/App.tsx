@@ -26,7 +26,7 @@ export default function App() {
         setSelectedProfile={setSelectedProfile}
       />
       
-      <main className="max-w-[1600px] mx-auto px-6 py-6 space-y-6 mt-[140px]">
+      <main className="max-w-[1600px] mx-auto px-8 lg:px-12 py-6 space-y-6 mt-[140px]">
         {/* Status Geral - Visão rápida */}
         <StatusGeral />
         
@@ -51,7 +51,7 @@ export default function App() {
 
       {/* Footer com informações */}
       <footer className="bg-white border-t border-gray-200 mt-12">
-        <div className="max-w-[1600px] mx-auto px-6 py-4">
+        <div className="max-w-[1600px] mx-auto px-8 lg:px-12 py-4">
           <div className="flex items-center justify-between text-gray-600 text-sm">
             <p>Quadro-Resumo do Contrato de Gestão - Dashboard Gerencial</p>
             <p>Última atualização: 16/12/2024</p>
