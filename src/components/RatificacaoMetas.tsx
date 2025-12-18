@@ -111,40 +111,19 @@ export function RatificacaoMetas() {
 
   const getColorClasses = (color: string) => {
     const colors = {
-      emerald: {
-        bg: 'bg-emerald-100',
-        text: 'text-emerald-700',
-        border: 'border-emerald-300',
-        hover: 'hover:bg-emerald-200',
-        active: 'bg-emerald-600 text-white',
-      },
-      amber: {
-        bg: 'bg-amber-100',
-        text: 'text-amber-700',
-        border: 'border-amber-300',
-        hover: 'hover:bg-amber-200',
-        active: 'bg-amber-600 text-white',
+      gray: {
+        bg: 'bg-gray-100',
+        text: 'text-gray-700',
+        border: 'border-gray-300',
+        hover: 'hover:bg-gray-200',
+        active: 'bg-gray-600 text-white',
       },
       red: {
         bg: 'bg-red-100',
         text: 'text-red-700',
         border: 'border-red-300',
         hover: 'hover:bg-red-200',
-        active: 'bg-red-600 text-white',
-      },
-      orange: {
-        bg: 'bg-orange-100',
-        text: 'text-orange-700',
-        border: 'border-orange-300',
-        hover: 'hover:bg-orange-200',
-        active: 'bg-orange-600 text-white',
-      },
-      slate: {
-        bg: 'bg-slate-100',
-        text: 'text-slate-700',
-        border: 'border-slate-300',
-        hover: 'hover:bg-slate-200',
-        active: 'bg-slate-600 text-white',
+        active: 'bg-[#E30613] text-white',
       },
     };
     return colors[color as keyof typeof colors];
